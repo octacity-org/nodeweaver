@@ -57,6 +57,10 @@ Run it with `cd examples/sample_package && python -c "import pkg; print(pkg.run(
 
 A hand-written example of the IR for one file (see `src/nodeweaver/ir.py`), used by `tests/test_ir.py`. It is not produced by the parser.
 
+## project-graph-example.json
+
+A hand-written example of the graph NodeWeaver produces for a part of `sample_basic` (see `src/nodeweaver/graph.py`). It is not produced by a backend. `tests/test_graph.py` checks that its line numbers match the sample files, so update it when you change `sample_basic`.
+
 ## Tests
 
 `tests/test_examples.py` checks that the valid samples compile and that `broken.py` still raises a `SyntaxError`, so a sample cannot change its purpose by accident.

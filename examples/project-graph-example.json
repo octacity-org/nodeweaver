@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1",
+  "backend": {"name": "codebase-memory-mcp", "version": "2.0.1"},
+  "files": [
+    {"path": "helpers.py", "status": "ok"},
+    {"path": "main.py", "status": "ok"},
+    {"path": "models.py", "status": "ok"}
+  ],
+  "nodes": [
+    {"id": "external::print", "kind": "external", "name": "print", "qualname": "print", "file": null, "line": null},
+    {"id": "helpers.py", "kind": "file", "name": "helpers.py", "qualname": "helpers.py", "file": "helpers.py", "line": null},
+    {"id": "helpers.py::make_label", "kind": "function", "name": "make_label", "qualname": "make_label", "file": "helpers.py", "line": 12},
+    {"id": "helpers.py::round_price", "kind": "function", "name": "round_price", "qualname": "round_price", "file": "helpers.py", "line": 8},
+    {"id": "main.py", "kind": "file", "name": "main.py", "qualname": "main.py", "file": "main.py", "line": null},
+    {"id": "main.py::build_items", "kind": "function", "name": "build_items", "qualname": "build_items", "file": "main.py", "line": 16},
+    {"id": "main.py::main", "kind": "function", "name": "main", "qualname": "main", "file": "main.py", "line": 20},
+    {"id": "models.py", "kind": "file", "name": "models.py", "qualname": "models.py", "file": "models.py", "line": null},
+    {"id": "models.py::DiscountedItem", "kind": "class", "name": "DiscountedItem", "qualname": "DiscountedItem", "file": "models.py", "line": 29},
+    {"id": "models.py::DiscountedItem.__init__", "kind": "method", "name": "__init__", "qualname": "DiscountedItem.__init__", "file": "models.py", "line": 30},
+    {"id": "models.py::Item", "kind": "class", "name": "Item", "qualname": "Item", "file": "models.py", "line": 6},
+    {"id": "models.py::Item.__init__", "kind": "method", "name": "__init__", "qualname": "Item.__init__", "file": "models.py", "line": 10},
+    {"id": "models.py::Item.describe", "kind": "method", "name": "describe", "qualname": "Item.describe", "file": "models.py", "line": 18},
+    {"id": "models.py::Item.save", "kind": "method", "name": "save", "qualname": "Item.save", "file": "models.py", "line": 21},
+    {"id": "models.py::Item.update_price", "kind": "method", "name": "update_price", "qualname": "Item.update_price", "file": "models.py", "line": 24}
+  ],
+  "edges": [
+    {"source": "helpers.py", "target": "helpers.py::make_label", "kind": "defines", "line": 12, "confidence": null},
+    {"source": "helpers.py", "target": "helpers.py::round_price", "kind": "defines", "line": 8, "confidence": null},
+    {"source": "main.py", "target": "main.py::main", "kind": "calls", "line": 47, "confidence": 0.9},
+    {"source": "main.py", "target": "main.py::build_items", "kind": "defines", "line": 16, "confidence": null},
+    {"source": "main.py", "target": "main.py::main", "kind": "defines", "line": 20, "confidence": null},
+    {"source": "main.py", "target": "helpers.py", "kind": "imports", "line": 13, "confidence": null},
+    {"source": "main.py", "target": "models.py", "kind": "imports", "line": 11, "confidence": null},
+    {"source": "main.py::build_items", "target": "models.py::DiscountedItem", "kind": "calls", "line": 17, "confidence": 0.85},
+    {"source": "main.py::build_items", "target": "models.py::Item", "kind": "calls", "line": 17, "confidence": 0.85},
+    {"source": "main.py::main", "target": "external::print", "kind": "calls", "line": 41, "confidence": 0.92},
+    {"source": "main.py::main", "target": "helpers.py::make_label", "kind": "calls", "line": 35, "confidence": 0.75},
+    {"source": "main.py::main", "target": "main.py::build_items", "kind": "calls", "line": 21, "confidence": 0.95},
+    {"source": "models.py", "target": "models.py::DiscountedItem", "kind": "defines", "line": 29, "confidence": null},
+    {"source": "models.py", "target": "models.py::Item", "kind": "defines", "line": 6, "confidence": null},
+    {"source": "models.py::DiscountedItem", "target": "models.py::DiscountedItem.__init__", "kind": "defines", "line": 30, "confidence": null},
+    {"source": "models.py::DiscountedItem", "target": "models.py::Item", "kind": "inherits", "line": 29, "confidence": null},
+    {"source": "models.py::DiscountedItem.__init__", "target": "models.py::Item.__init__", "kind": "calls", "line": 31, "confidence": 0.9},
+    {"source": "models.py::Item", "target": "models.py::Item.__init__", "kind": "defines", "line": 10, "confidence": null},
+    {"source": "models.py::Item", "target": "models.py::Item.describe", "kind": "defines", "line": 18, "confidence": null},
+    {"source": "models.py::Item", "target": "models.py::Item.save", "kind": "defines", "line": 21, "confidence": null},
+    {"source": "models.py::Item", "target": "models.py::Item.update_price", "kind": "defines", "line": 24, "confidence": null},
+    {"source": "models.py::Item.save", "target": "models.py::Item.describe", "kind": "calls", "line": 22, "confidence": 0.9},
+    {"source": "models.py::Item.update_price", "target": "models.py::Item.save", "kind": "calls", "line": 26, "confidence": 0.9}
+  ]
+}
